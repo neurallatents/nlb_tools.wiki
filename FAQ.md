@@ -21,8 +21,8 @@ make_params = PARAMS[dataset_name]['make_params'].copy()
 make_params['align_field'] = f'{align_field}_{submission_bin_size}ms'
 
 # Use new make_params for tensor creation functions
-train_dict = make_train_input_tensors(dataset, dataset_name, train_split, update_params={'make_params': new_make_params})
-eval_dict = make_eval_input_tensors(dataset, dataset_name, eval_split, update_params={'make_params': new_make_params}
+train_dict = make_train_input_tensors(dataset, dataset_name, train_split, update_params={'make_params': make_params})
+eval_dict = make_eval_input_tensors(dataset, dataset_name, eval_split, update_params={'make_params': make_params}
 ```
 The tensors in `train_dict` and `eval_dict` are at 1 ms bin size but are aligned just as the 5 ms tensors would be.
 
