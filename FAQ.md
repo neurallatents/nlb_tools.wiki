@@ -1,6 +1,6 @@
 ### Can I train my model at a different bin size and re-bin or upsample the data to the desired submission bin size?
 
-For the competition, you are allowed to do this, though we recommend that you note this along with your submission in the EvalAI submission metadata, either in the 'Method description' field or the 'Additional materials' field.
+For the competition, you are allowed to do this, though we recommend that you make note of this in the EvalAI submission metadata, either in the 'Method description' field or the 'Additional materials' field.
 
 Due to the way `NWBDataset` handles resampling/binning data, the naive approach of running provided functions at the desired modeling bin size is not optimal. `NWBDataset` bins data starting from the beginning of the recording, not individually for each trial window, so all timestamps after resampling are multiples of the new bin size. Thus, if a given trial's alignment window does not lie exactly on a multiple of the bin size, the actual data included in the resampled alignment window is not the same as the true data lying within the alignment window at the original 1 ms resolution.
 
