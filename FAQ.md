@@ -1,5 +1,3 @@
-# FAQ
-
 ### Can I train my model at a different bin size and re-bin or upsample the data to the desired submission bin size?
 
 For the competition, you are allowed to do this, though we recommend that you note this along with your submission in the EvalAI submission metadata, either in the 'Method description' field or the 'Additional materials' field.
